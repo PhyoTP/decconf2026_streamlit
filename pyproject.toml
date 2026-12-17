@@ -1,0 +1,12 @@
+[project]
+name = "my-streamlit-app"
+version = "0.1.0"
+requires-python = ">=3.15"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "onemap-sg-cli==0.3.0",
+    "onemapsg==1.0.3",
+    "pandas-stubs~=3.1.0",
+    "python-dotenv>=1.2.4",
+    "streamlit==1.67.0",
+]
